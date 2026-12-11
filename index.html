@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ru">
   <head>
@@ -9,14 +8,13 @@
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-CkY_H-io.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-aGjbbwmP.css">
+    <script type="module" crossorigin src="./assets/index-deTgdY-X.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DfDK3l-y.css">
   </head>
 
   <body class="page">
     <div class="page__content">
 
-      <!-- Шапка -->
       <header class="header page__section">
         <img
           src="./assets/logo-C_QQpFK1.svg"
@@ -27,7 +25,6 @@
 
       <main class="content">
 
-        <!-- Профиль пользователя -->
         <section class="profile page__section">
           <div class="profile__image"></div>
 
@@ -50,19 +47,16 @@
           ></button>
         </section>
 
-        <!-- Карточки -->
         <section class="places page__section">
           <ul class="places__list"></ul>
         </section>
 
       </main>
 
-      <!-- Подвал -->
       <footer class="footer page__section">
         <p class="footer__copyright">© 2025 Mesto Russia</p>
       </footer>
 
-      <!-- Попап редактирования профиля -->
       <div class="popup popup_type_edit">
         <div class="popup__content">
           <button type="button" class="popup__close" aria-label="Закрыть"></button>
@@ -80,7 +74,7 @@
                 required
                 minlength="2"
                 maxlength="40"
-                pattern="[A-Za-zА-Яа-яЁё -]+"
+                pattern="[A-Za-zА-Яа-яЁё \-]+"
                 data-error-message="Разрешены только латинские, кириллические буквы, знаки дефиса и пробелы"
               />
               <span class="popup__error" id="user-name-error"></span>
@@ -111,7 +105,6 @@
         </div>
       </div>
 
-      <!-- Попап добавления карточки -->
       <div class="popup popup_type_new-card">
         <div class="popup__content">
           <button type="button" class="popup__close" aria-label="Закрыть"></button>
@@ -129,7 +122,7 @@
                 required
                 minlength="2"
                 maxlength="30"
-                pattern="[A-Za-zА-Яа-яЁё -]+"
+                pattern="[A-Za-zА-Яа-яЁё \-]+"
                 data-error-message="Разрешены только латинские, кириллические буквы, знаки дефиса и пробелы"
               />
               <span class="popup__error" id="place-name-error"></span>
@@ -158,7 +151,6 @@
         </div>
       </div>
 
-      <!-- Попап просмотра изображения -->
       <div class="popup popup_type_image">
         <div class="popup__content popup__content_content_image">
           <button type="button" class="popup__close" aria-label="Закрыть"></button>
@@ -169,7 +161,6 @@
         </div>
       </div>
 
-      <!-- Попап обновления аватара -->
       <div class="popup popup_type_edit-avatar">
         <div class="popup__content">
           <button type="button" class="popup__close" aria-label="Закрыть"></button>
@@ -200,7 +191,6 @@
         </div>
       </div>
 
-      <!-- Попап информации о карточке -->
       <div class="popup popup_type_info">
         <div class="popup__content popup__content_content_info">
 
@@ -214,10 +204,8 @@
             Информация о карточке
           </h3>
 
-          <!-- Информация о карточке -->
           <dl class="popup__info"></dl>
 
-          <!-- Пользователи, поставившие лайк -->
           <h4 class="popup__text">Лайкнули:</h4>
 
           <ul class="popup__list"></ul>
@@ -227,9 +215,7 @@
 
     </div>
 
-    <!-- JavaScript -->
 
-    <!-- Шаблон карточки -->
     <template id="card-template">
       <li class="places__item card">
 
@@ -241,14 +227,12 @@
 
         <div class="card__control">
 
-          <!-- Кнопка информации -->
           <button
             type="button"
             class="card__control-button card__control-button_type_info"
             aria-label="Информация о карточке"
           ></button>
 
-          <!-- Кнопка удаления -->
           <button
             type="button"
             class="card__control-button card__control-button_type_delete"
@@ -277,7 +261,6 @@
       </li>
     </template>
 
-    <!-- Шаблон строки информации о карточке -->
     <template id="popup-info-definition-template">
       <div class="popup__info-item">
         <dt class="popup__info-term"></dt>
@@ -285,7 +268,6 @@
       </div>
     </template>
 
-    <!-- Шаблон имени пользователя, поставившего лайк -->
     <template id="popup-info-user-preview-template">
       <li class="popup__list-item popup__list-item_type_badge"></li>
     </template>
